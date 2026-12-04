@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Two computers connected over SSH">
+  <rect x="4" y="14" width="24" height="17" rx="3" fill="#1f6feb"/>
+  <rect x="10" y="31" width="12" height="3" rx="1.5" fill="#1f6feb"/>
+  <rect x="5.5" y="35" width="21" height="3.5" rx="1.75" fill="#0b4fae"/>
+  <rect x="36" y="14" width="24" height="17" rx="3" fill="#149b8c"/>
+  <rect x="42" y="31" width="12" height="3" rx="1.5" fill="#149b8c"/>
+  <rect x="37.5" y="35" width="21" height="3.5" rx="1.75" fill="#0c6f65"/>
+  <path d="M29 21.5h6.5m0 0-3-3m3 3-3 3" fill="none" stroke="#e3b341" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35 42.5h-6.5m0 0 3-3m-3 3 3 3" fill="none" stroke="#e3b341" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="20" y="40" width="24" height="12" rx="3" fill="#0f172a"/>
+  <circle cx="26" cy="46" r="1.6" fill="#7ee787"/>
+  <path d="M30 46h9" stroke="#7ee787" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,48 @@
+{
+  "name": "@local/dsh-remote-ssh",
+  "version": "0.1.0",
+  "description": "Use another computer's full DeepSeek Harness app from this one over SSH.",
+  "license": "MIT",
+  "author": "tangf-ai",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tangf-ai/dsh-remote-ssh.git"
+  },
+  "homepage": "https://github.com/tangf-ai/dsh-remote-ssh#readme",
+  "bugs": {
+    "url": "https://github.com/tangf-ai/dsh-remote-ssh/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "ssh",
+    "remote",
+    "tunnel"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-settings"]
+    }
+  }
+}

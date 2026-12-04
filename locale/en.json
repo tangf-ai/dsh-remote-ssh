@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SSH remote access",
+    "description": "Use one computer's full DSH from another computer over SSH. Install this bundle on both: here, the Remote access entry at the top of the sidebar shows the 0600 pairing file and can turn sharing off; on the other computer, open Remote access in the sidebar, enter user@host, and click Connect. That computer reuses an existing SSH connection, or opens Terminal once for the login password, reads the pairing file, forwards this DSH's loopback port, and opens the full DSH in a browser. No LAN port is opened and no new SSH key is required. Disconnecting ends a tunnel; turning sharing off deletes the pairing file. Connected computers are listed under Saved computers and stay there across DSH restarts."
+  }
+}
